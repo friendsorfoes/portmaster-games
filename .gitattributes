@@ -1,6 +1,2 @@
 * text=auto eol=lf
 *.png binary
-*.bin binary
-*.bed binary
-*.band binary
-*.rush binary
