@@ -1,0 +1,2 @@
+Wallball's code and graphics are original work by this repository's owner.
+SDL2 is not bundled; the game uses the copy already on the device (zlib license).

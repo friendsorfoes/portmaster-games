@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Wallball.sh</path>
+    <name>Wallball</name>
+    <desc>Keep the ball in play against three walls.</desc>
+    <genre>Arcade</genre>
+    <image>./wallball/screenshot.png</image>
+  </game>
+</gameList>

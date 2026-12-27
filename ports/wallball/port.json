@@ -1,0 +1,19 @@
+{
+    "version": 4,
+    "name": "wallball.zip",
+    "items": ["Wallball.sh", "wallball/"],
+    "items_opt": null,
+    "attr": {
+        "title": "Wallball",
+        "desc": "Keep the ball in play against three walls.",
+        "inst": "Ready to run. D-pad moves, A restarts, SELECT+START quits.",
+        "genres": ["arcade"],
+        "porter": ["me"],
+        "image": {},
+        "rtr": true,
+        "exp": false,
+        "runtime": [],
+        "reqs": [],
+        "arch": ["aarch64"]
+    }
+}
