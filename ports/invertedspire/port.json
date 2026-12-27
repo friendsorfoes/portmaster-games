@@ -1,0 +1,19 @@
+{
+    "version": 4,
+    "name": "invertedspire.zip",
+    "items": ["The Inverted Spire.sh", "invertedspire/"],
+    "items_opt": null,
+    "attr": {
+        "title": "The Inverted Spire",
+        "desc": "A dark, dreamlike exploration game. A cathedral spire hangs point-down into the earth, and its flames have gone out.",
+        "inst": "Ready to run. Select opens the book, SELECT+START quits.",
+        "genres": ["adventure", "platformer"],
+        "porter": ["me"],
+        "image": {},
+        "rtr": true,
+        "exp": false,
+        "runtime": [],
+        "reqs": [],
+        "arch": ["aarch64"]
+    }
+}
