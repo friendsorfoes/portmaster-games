@@ -29,7 +29,7 @@ int main(void)
     const char *limit = getenv("GAME_MAX_FRAMES");      /* for automated tests */
     int max_frames = limit ? atoi(limit) : 0, frame = 0, running = 1;
     int px = 136, x = 160, y = 60, dx = 2, dy = 2, score = 0, best = 0, lives = 3;
-    Uint64 next = SDL_GetTicks64();
+    Uint32 next = SDL_GetTicks();
 
     while (running) {
         SDL_Event e;
@@ -96,8 +96,8 @@ int main(void)
         SDL_RenderPresent(ren);
 
         next += 16;                                     /* ~60 Hz even without vsync */
-        Uint64 now = SDL_GetTicks64();
-        if (next > now) SDL_Delay((Uint32)(next - now)); else next = now;
+        Uint32 now = SDL_GetTicks();
+        if ((Sint32)(next - now) > 0) SDL_Delay(next - now); else next = now;
     }
     if (pad) SDL_GameControllerClose(pad);
     SDL_Quit();
